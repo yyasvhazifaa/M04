@@ -1,0 +1,58 @@
+/* Wrapper for menu */
+#wrapper {
+    width: 600px;
+    margin: auto;
+}
+
+/* Style awal menu dan untuk menghilangkan list style */
+#menu ul {
+    font-family: Arial, Verdana;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* Membuat menu menjadi horizontal dengan display block */
+#menu ul li {
+    display: block;
+    position: relative;
+    float: left;
+}
+/* Untuk menyembunyikan ul li (submenu) */
+#menu li ul {
+    display: none;
+
+}
+
+/* Style sebelum cursor mouse di arahkan (menu utama) */
+#menu ul li a {
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+    padding: 5px 15px 5px 15px;
+    background: #a14343;
+    margin-left: 10px;
+    white-space: nowrap;
+}
+#menu ul li a:hover {
+    background-color: #666;
+}
+#menu li:hover ul{
+    display: block;
+    position: absolute;
+}
+/* Style setelah cursor diarahkan */
+#menu li:hover li {
+    float: none;
+    font-size: 11px;
+}
+
+/* Untuk menampilkan submenu jika ada */
+#menu li:hover a {
+    background: #3b3b3b;
+}
+
+#menu li:hover li a:hover{
+    background: #666;
+}
